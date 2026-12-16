@@ -6,6 +6,7 @@ import SEOHead from '../components/SEOHead';
 import PageHero from '../components/PageHero';
 import Reveal from '../components/Reveal';
 import CTA from '../components/CTA';
+import DinestroomHook from '../components/dinestroom/DinestroomHook';
 
 export default function IndustryDetailPage() {
   const { slug } = useParams();
@@ -108,6 +109,8 @@ export default function IndustryDetailPage() {
           </div>
         </div>
       </section>
+
+      {industry.showDinestroom && <DinestroomHook />}
 
       {relatedPost && (
         <section className="post-more">

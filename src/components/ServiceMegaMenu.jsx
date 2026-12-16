@@ -123,6 +123,7 @@ export default function ServiceMegaMenu({ onClose }) {
         </div>
 
         <div className="mm-foot">
+          <Link to="/dinestroom" className="mm-foot-new" onClick={onClose}>🍽️ New: Dinestroom Vision</Link>
           <Link to="/services#audit" onClick={onClose}>⚡ Test your website free</Link>
           <Link to="/services#plan" onClick={onClose}>🧭 Build your plan in 20s</Link>
           <Link to="/services" className="mm-foot-all" onClick={onClose}>All services →</Link>

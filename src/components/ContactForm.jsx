@@ -17,6 +17,7 @@ const SERVICE_OPTIONS = [
   'Website & Landing Pages',
   'Branding & Content Creation',
   'Creative Design & Video Editing',
+  'Dinestroom Vision (AI CCTV for restaurants)',
   'Something else',
 ];
 
@@ -29,6 +30,7 @@ const REACTIONS = {
   'Mobile App Development (Flutter / React Native / iOS / Android)': 'An app! iPhone and Android, coming up 📱',
   'E-Commerce Solutions (Shopify / WooCommerce)': 'Let’s get your store selling 🛒',
   'Digital Marketing, SEO & Performance Growth': 'More customers — say no more 📈',
+  'Dinestroom Vision (AI CCTV for restaurants)': 'Let’s put your cameras to work 🍽️',
   'Something else': 'No problem — tell us the situation, we’ll figure it out together 🤝',
 };
 

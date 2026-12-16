@@ -4,6 +4,7 @@ import GrowthStory from '../components/home/GrowthStory';
 import FunkyProjectLab from '../components/home/FunkyProjectLab';
 import AgencySwitch from '../components/home/AgencySwitch';
 import BusinessStreet from '../components/home/BusinessStreet';
+import DinestroomHook from '../components/dinestroom/DinestroomHook';
 import AskUs from '../components/home/AskUs';
 import { homeFaqSchema } from '../data/homeFaq';
 import SentenceForm from '../components/home/SentenceForm';
@@ -36,6 +37,7 @@ export default function Home() {
       
       {/* Stylish & Funky Neo-Digital Sections */}
       <WorkWall />
+      <DinestroomHook />
       <GrowthStory />
       <FunkyProjectLab />
       <AgencySwitch />

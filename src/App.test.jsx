@@ -22,6 +22,7 @@ describe('routing', () => {
 
   it.each([
     ['/services', 'Two paths.'],
+    ['/dinestroom', 'sharpest floor manager.'],
     ['/about', 'The origin story'],
     ['/global-reach', 'Local insight, wherever your audience hangs out.'],
     ['/process', 'One engagement, four checkpoints.'],

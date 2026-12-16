@@ -196,6 +196,7 @@
   transition: border-color 0.2s, transform 0.2s var(--ease);
 }
 .nav-links .mm-foot a:hover { border-color: var(--purple); transform: translateY(-1px); }
+.nav-links .mm-foot .mm-foot-new { color: #b45309; border-color: rgba(245, 158, 11, 0.45); background: rgba(255, 181, 71, 0.12); }
 .nav-links .mm-foot .mm-foot-all { margin-left: auto; color: #fff; border-color: transparent; background: var(--grad-brand); }
 
 /* inside the mobile menu: a simple stacked list */

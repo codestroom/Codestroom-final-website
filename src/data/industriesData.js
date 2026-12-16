@@ -2,6 +2,7 @@ export const INDUSTRIES_DATA = {
   restaurants: {
     slug: 'restaurants',
     blogSlug: 'restaurant-marketing-beyond-delivery-apps',
+    showDinestroom: true,
     name: 'Restaurants',
     title: 'Digital Marketing for Restaurants',
     description:
