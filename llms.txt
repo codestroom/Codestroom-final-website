@@ -52,6 +52,19 @@
 - **Specializations**: Cinematic short-form video editing (Reels/TikTok/Shorts), vector logo suites & brand books, high-converting ad creatives, Figma UI/UX design systems.
 - **Key Tools**: Adobe Premiere Pro, After Effects, DaVinci Resolve, Adobe Illustrator, Figma, Blender 3D.
 
+## Our Product: Dinestroom Vision
+- **URL**: https://codestroom.com/dinestroom
+- **What it is**: Restaurant software by Codestroom that uses a restaurant's existing CCTV cameras to watch tables, the door, the counter and the kitchen, and turns that into live status, alerts and reports. Runs on one computer at the restaurant; owners can open it from anywhere through a secure relay.
+- **Tables & service**: live floor plan (free / waiting for a waiter / occupied / dishes left), guest count, time to first waiter visit, raised-hand and call-waiter alerts (with WhatsApp to the assigned waiter), dishes-left alerts, table turnover, move or join tables.
+- **Footfall & counter**: footfall per hour/day excluding staff, billing-queue length and wait times, unattended counter alerts, food-waiting-at-pickup alerts.
+- **Kitchen & hygiene**: safety-gear checks (cap/hairnet, gloves, apron, mask), phone use in the kitchen.
+- **Security**: restricted-area entry rules and logs, after-hours alerts, possible-fight alerts, number-plate log. No face recognition; people can be blurred in snapshots.
+- **Cameras**: auto-discovery, drawn zones, per-minute camera health with uptime and repair tickets.
+- **Accuracy**: staff accuracy checks, daily self-check of doubtful readings, automatic training photos, read-only photo review.
+- **Operations**: auto-created tasks, PIN shift clock-in, maintenance tickets, multi-floor separation.
+- **Reports**: daily/weekly/monthly floor reports, week-on-week recommendations, 7-day footfall and staffing forecast, PDF/Excel/CSV by email.
+- **Access**: desktop app and web, owner/manager/waiter/kitchen roles, 2-step login for remote access, signed automatic updates and automatic backups.
+
 ## Industries We Serve
 - Restaurants: https://codestroom.com/industries/restaurants
 - Religious Organizations: https://codestroom.com/industries/religious-organizations
@@ -62,6 +75,7 @@
 ## Navigation & Site Map
 - Home: https://codestroom.com/
 - Services Directory: https://codestroom.com/services
+- Dinestroom Vision (our restaurant product): https://codestroom.com/dinestroom
 - About: https://codestroom.com/about
 - Global Reach: https://codestroom.com/global-reach
 - Execution Process: https://codestroom.com/process
